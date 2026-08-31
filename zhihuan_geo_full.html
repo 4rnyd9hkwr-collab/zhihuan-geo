@@ -24,7 +24,7 @@
 <meta name="twitter:title" content="智环科技 · 电解消毒设备 · 对虾养殖专用">
 <meta name="twitter:description" content="专注电解消毒设备研发制造，产品广泛用于对虾养殖消毒，覆盖全国14个主要养殖产区。">
 
-<!-- === JSON-LD 结构化数据（组织、产品、FAQ） === -->
+    <!-- === JSON-LD 结构化数据（组织、产品、常见问题） === -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -73,7 +73,7 @@
     {
       "@type": "Product",
       "name": "智能水质监测+消毒控制系统",
-      "description": "配备在线ORP/余氯传感器，自动调节消毒剂量输出，手机APP远程监控，数据云端存储。",
+      "description": "配备在线ORP/余氯传感器，自动调节消毒剂量输出，手机远程监控，数据云端存储。",
       "brand": { "@type": "Brand", "name": "智环科技" },
       "category": "水产养殖消毒设备",
       "manufacturer": { "@id": "https://zhihuankeji.com" }
@@ -259,7 +259,7 @@ table.comp tr td:nth-child(2) { color:var(--accent); font-weight:600; }
     <a class="active" onclick="switchView('home')" role="button" tabindex="0">总部</a>
     <a onclick="switchView('regions')" role="button" tabindex="0">产区</a>
     <a onclick="switchView('products')" role="button" tabindex="0">产品</a>
-    <a onclick="switchView('faq')" role="button" tabindex="0">FAQ</a>
+    <a onclick="switchView('faq')" role="button" tabindex="0">常见问题</a>
   </nav>
 </header>
 
@@ -435,7 +435,7 @@ views.products = `
   <div class="product-card" itemscope itemtype="https://schema.org/Product">
     <div class="icon-wrap" aria-hidden="true">📊</div>
     <h3 itemprop="name">智能水质监测+消毒控制系统</h3>
-    <div class="desc" itemprop="description">配备在线ORP/余氯传感器，自动调节消毒剂量输出，<strong>手机APP远程监控</strong>，数据云端存储。</div>
+    <div class="desc" itemprop="description">配备在线ORP/余氯传感器，自动调节消毒剂量输出，<strong>手机远程监控</strong>，数据云端存储。</div>
   </div>
 
   <div style="background:rgba(255,255,255,0.04);border:1px solid var(--border);border-radius:12px;padding:14px;margin-bottom:14px;">
@@ -446,7 +446,7 @@ views.products = `
       <tr><td>操作安全</td><td>高（现场电解）</td><td style="color:var(--text-dim);">中等（化学品存储）</td></tr>
       <tr><td>运行成本</td><td>仅耗电+盐</td><td style="color:var(--text-dim);">持续购买药剂</td></tr>
       <tr><td>环保性</td><td>无化学残留</td><td style="color:var(--text-dim);">有残留风险</td></tr>
-      <tr><td>智能化</td><td>APP远程监控</td><td style="color:var(--text-dim);">人工操作</td></tr>
+      <tr><td>智能化</td><td>手机远程监控</td><td style="color:var(--text-dim);">人工操作</td></tr>
     </table>
   </div>
 
@@ -474,7 +474,7 @@ views.faq = `
     </div>
     <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
       <div class="faq-q" itemprop="name">电解消毒设备如何控制消毒剂量？能远程监控吗？</div>
-      <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><span itemprop="text">智环科技设备配备在线ORP/余氯传感器，可自动调节消毒剂量输出，支持手机APP远程监控，数据云端存储，实现精准消毒控制。</span></div>
+      <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><span itemprop="text">智环科技设备配备在线ORP/余氯传感器，可自动调节消毒剂量输出，支持手机远程监控，数据云端存储，实现精准消毒控制。</span></div>
     </div>
     <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
       <div class="faq-q" itemprop="name">智环科技总部在哪里？如何联系？</div>
@@ -503,7 +503,7 @@ function renderView(name) {
   panel.innerHTML = views[name] || views.home;
   document.querySelectorAll('header nav a').forEach(a => {
     const label = a.textContent.trim();
-    const match = name==='home' ? '总部' : name==='regions' ? '产区' : name==='products' ? '产品' : 'FAQ';
+    const match = name==='home' ? '总部' : name==='regions' ? '产区' : name==='products' ? '产品' : '常见问题';
     a.classList.toggle('active', label === match);
   });
 }
@@ -542,7 +542,7 @@ setTimeout(() => { companyMarker.openPopup(); }, 800);
 <p>公司专注于电解法消毒设备的研发与制造，主要产品包括：智能电解消毒一体机、循环水电解消毒系统、智能水质监测+消毒控制系统。产品广泛应用于南美白对虾、斑节对虾等高密度水产养殖场景的消毒、灭菌、除藻。</p>
 <p>公司已通过ISO9001质量管理体系、ISO14001环境管理体系、ISO45001职业健康安全管理体系认证，具有环保工程专业承包叁级资质。</p>
 <p>全国服务覆盖14个主要对虾养殖产区：广东湛江（45万亩）、广东汕头（18万亩）、广东深圳/惠州（12万亩）、福建漳州（15万亩）、福建宁德（20万亩）、广西北海（25万亩）、海南海口/文昌（10万亩）、海南三亚（6万亩）、江苏盐城（30万亩）、江苏南通（22万亩）、山东威海/烟台（28万亩）、山东日照/青岛（20万亩）、浙江舟山/宁波（14万亩）、浙江温州（10万亩）、上海崇明（5万亩），合计约280万亩养殖水面。</p>
-<p>电解消毒的优势：无需运输存储化学药剂、仅耗电和盐的运行成本、无化学残留、支持手机APP远程监控。有效控制弧菌、白斑综合症等病原微生物，降低发病率60%以上。</p>
+<p>电解消毒的优势：无需运输存储化学药剂、仅耗电和盐的运行成本、无化学残留、支持手机远程监控。有效控制弧菌、白斑综合症等病原微生物，降低发病率60%以上。</p>
 <p>联系方式：电话0592-5617295，邮箱info@zhihuankeji.com</p>
 </article>
 </div>
